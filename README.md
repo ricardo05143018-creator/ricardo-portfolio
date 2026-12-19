@@ -1,4 +1,3 @@
-
 # Zhixun Zheng
 
 Research, code, and writing, collected in one place.
@@ -30,9 +29,15 @@ I built and revised this model during the 2026 World Cup. It started with hand-s
 
 - [Code & Version History](https://github.com/ricardo05143018-creator/soccer-poisson-model)
 
+### 05. Drum Timing Analysis
+
+I recorded myself tapping on my desk to see how consistently I could keep a beat. A surprisingly high correlation between consecutive timing errors led me to investigate how much of that pattern came from the way I calculated those errors. I then examined how timestamp noise affects motor and clock variance estimates.
+
+- [Code, Analysis & Figures](https://github.com/ricardo05143018-creator/drum-timing-analysis)
+
 ## Fiction & Creative Writing
 
-### 05. Orchard Place
+### 06. Orchard Place
 
 A novel of approximately 43,000 words, told across fifteen chapters and an epilogue.
 
@@ -41,7 +46,7 @@ I also built a companion website where readers can explore the story beyond the 
 - [Read the Novel & Explore the Archive](https://orchard-place-preview.vercel.app/)
 - [Complete Novel (PDF)](./Orchard_Place.pdf)
 
-### 06. Eleven Days, Ten Years
+### 07. Eleven Days, Ten Years
 
 I watched ten years of *My Hero Academia* in eleven days, then wrote about what it felt like to experience so much of a story almost all at once.
 
@@ -49,13 +54,13 @@ The resulting literary essay follows what happened to my sense of time, memory, 
 
 - [Read the Essay (PDF)](./Eleven%20Days,%20Ten%20Years.pdf)
 
-### 07. If Anything Is Wrong
+### 08. If Anything Is Wrong
 
 A 16-page experimental story that begins with small corrections to dates and objects. As the corrections accumulate, they start changing entire passages, the chronology, and eventually the relationship at the center of the story.
 
 - [Read the Story (PDF)](./If_Anything_Is_Wrong.pdf)
 
-### 08. Independent Creative Nonfiction
+### 09. Independent Creative Nonfiction
 
 Three essays: a World Cup comeback, a band arrangement, and an attempt to explain code to my mother.
 
