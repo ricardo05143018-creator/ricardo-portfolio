@@ -10,6 +10,10 @@ Big Fat Fish is a 2D game in which the boss's health bar measures dizziness.
 
 The video below is a 35-second excerpt from Level 3 of V1, starting as the boss prepares to counter with her tail and ending with the results screen.
 
+
+https://github.com/user-attachments/assets/cdab9722-8282-489d-b411-d92f1e1feec8
+
+
 I'm currently rebuilding the game from scratch, redesigning the characters and backgrounds and rewriting the story of the fight. I've kept Big Fat Fish's overall look, making her slightly smaller and adjusting her outfit, facial features, and body proportions.
 
 I'm expanding the original third level, which lasted about a minute, into a standalone game with at least five minutes of gameplay planned.
