@@ -53,7 +53,6 @@ A 16-page experimental story that begins with small corrections to dates and obj
 Three essays: a World Cup comeback, a band arrangement, and an attempt to explain code to my mother.
 
 - [I Liked It Less (PDF)](./I%20Liked%20It%20Less.pdf)
-- [Ten Minutes Left (PDF)](./Ten%20Minutes%20Left.pdf)
 - [The First Line (PDF)](./The%20First%20Line.pdf)
 
 ## Research & Computational Projects
